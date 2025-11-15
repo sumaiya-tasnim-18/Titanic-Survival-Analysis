@@ -30,4 +30,5 @@ The project delivered a fully cleaned dataset, comprehensive exploratory analysi
 
 # 🗂️ Project's Final Important Chart: 
 # 🚢🌊⚓Insights & Trends on Titanic Survival (image):
-<img width="1743" height="982" alt="image" src="https://github.com/user-attachments/assets/b3136da4-6cc2-4a60-b17c-0419fa0ace0c" />
+<img width="1743" height="982" alt="image" src="https://github.com/user-attachments/assets/0859d79e-600a-445e-86a8-8abf34df093f" />
+
